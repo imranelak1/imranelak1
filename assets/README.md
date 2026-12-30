@@ -1,6 +1,8 @@
 # Profile artwork
 
-The banner is an original AI-generated illustration of a figure beneath a suspended pyramid. The small section markers repeat its silhouette.
+The banner pairs an original AI-generated illustration with a six-second animation rendered locally. The light gathers in the figure’s hand before the blast fractures the concrete. Each fragment follows its own trajectory and rotation. The lettering stays fixed.
+
+`force.webp` loops at 25 frames per second. The profile uses `force.jpg` when the viewer prefers reduced motion. The contribution heading repeats the pyramid silhouette.
 
 The technology strip uses local SVG symbols and Space Grotesk lettering converted to outlines. The desktop version has one row and the mobile version has two. Both work without external fonts, scripts or icon services.
 
