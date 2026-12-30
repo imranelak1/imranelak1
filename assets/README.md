@@ -1,14 +1,16 @@
 # Profile artwork
 
-`banner.svg` is a self-contained animated vector: outlined Space Grotesk lettering
-and a mathematically drawn trefoil. It loads no scripts, external fonts or images.
-Its animations become static when the visitor prefers reduced motion.
+The banner is an original AI-generated illustration of a figure beneath a suspended pyramid. The small section markers repeat its silhouette.
 
-To rebuild it, install `fonttools` and run `python scripts/build-banner.py`.
+The technology strip uses local SVG symbols and Space Grotesk lettering converted to outlines. The desktop version has one row and the mobile version has two. Both work without external fonts, scripts or icon services.
 
-Space Grotesk is by Florian Karsten and distributed under the SIL Open Font
-License. The font and its license are in `fonts/`.
-Source: https://github.com/google/fonts/tree/main/ofl/spacegrotesk
+To rebuild both SVGs with Python 3.9 or newer, run these commands from the repository root.
 
-Technology icons in the profile are served by https://skillicons.dev.
-The contribution animation is generated daily by https://github.com/Platane/snk.
+```sh
+python3 -m pip install fonttools
+python3 scripts/build-stack.py
+```
+
+[Space Grotesk](https://github.com/google/fonts/tree/main/ofl/spacegrotesk) is by Florian Karsten. The font and its [SIL Open Font License](fonts/OFL.txt) are in `fonts/`.
+
+The [contribution workflow](../.github/workflows/snake.yml) uses [Platane/snk](https://github.com/Platane/snk) to generate light and dark SVGs on the `output` branch daily. Both respect reduced motion.
