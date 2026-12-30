@@ -20,6 +20,6 @@ I’m **Imrane**, a software engineering intern building full-stack apps with **
 ### <img src="./assets/mark.svg" width="22" alt="" /> Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imranelak1/imranelak1/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" alt="A snake tracing my GitHub contributions across a red activity grid" src="https://raw.githubusercontent.com/imranelak1/imranelak1/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imranelak1/imranelak1/output/github-contribution-grid-snake-dark.svg?theme=red" />
+  <img width="100%" alt="A snake tracing my GitHub contributions across a red activity grid" src="https://raw.githubusercontent.com/imranelak1/imranelak1/output/github-contribution-grid-snake.svg?theme=red" />
 </picture>
