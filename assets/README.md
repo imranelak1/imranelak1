@@ -1,8 +1,8 @@
 # Profile artwork
 
-The banner pairs an original AI-generated illustration with a six-second animation rendered locally. The light gathers in the figure’s hand before the blast fractures the concrete. Each fragment follows its own trajectory and rotation. The lettering stays fixed.
+The banner pairs an original AI-generated background with a locally rendered 3D arm and gauntlet. The brawler pulls the fist back, extends the elbow, turns the wrist and strikes the balcony. A shockwave scatters concrete on impact, then the arm recoils. The lettering stays fixed throughout the six-second loop.
 
-`force.webp` loops at 25 frames per second. The profile uses `force.jpg` when the viewer prefers reduced motion. The contribution heading repeats the pyramid silhouette.
+`brawler.webp` loops at 25 frames per second. The profile uses `brawler.jpg` when the viewer prefers reduced motion. The contribution heading repeats the pyramid silhouette.
 
 The technology strip uses local SVG symbols and Space Grotesk lettering converted to outlines. The desktop version has one row and the mobile version has two. Both work without external fonts, scripts or icon services.
 

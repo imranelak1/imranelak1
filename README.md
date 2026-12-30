@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/force.jpg" />
-    <img src="./assets/force.webp" width="100%" alt="Imrane Lakniti — Software Engineering Intern, Java Full Stack. A figure beneath a black pyramid sends a shockwave through a concrete atrium." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/brawler.jpg" />
+    <img src="./assets/brawler.webp" width="100%" alt="Imrane Lakniti — Software Engineering Intern, Java Full Stack. A low-poly brawler in a grinning skull mask smashes a concrete balcony with a giant red gauntlet." />
   </picture>
 </p>
 
